@@ -66,7 +66,7 @@ I focused on things a host can control, such as replying quickly or verifying th
 
 The easiest way is Google Colab, so nothing needs to be installed.
 
-1. Open [`notebooks/airbnb_regression.ipynb`](notebooks/airbnb_multi-regression.ipynb) and click **Open in Colab**, or upload it at [colab.research.google.com](https://colab.research.google.com).
+1. Open [`notebooks/airbnb_multi-regression.ipynb`](notebooks/airbnb_multi-regression.ipynb) and click **Open in Colab**, or upload it at [colab.research.google.com](https://colab.research.google.com).
 2. Upload `data/Edited_listings.xlsx` using the folder icon on the left.
 3. Click **Runtime > Run all**.
 
