@@ -4,7 +4,7 @@ New Airbnb hosts in Greater Manchester grew sharply after COVID, but they fill f
 
 **Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/soheil.esteki7110/viz/WhyCOVIDIncreasedAirbnbHostsinManchesterbutNotBookings/Dashboard4)
 
-[![Dashboard preview](images/dashboard.png)](https://public.tableau.com/app/profile/soheil.esteki7110/viz/WhyCOVIDIncreasedAirbnbHostsinManchesterbutNotBookings/Dashboard4)
+[![Dashboard preview](dashboard.png)](https://public.tableau.com/app/profile/soheil.esteki7110/viz/WhyCOVIDIncreasedAirbnbHostsinManchesterbutNotBookings/Dashboard4)
 
 **Tools:** Python (pandas, statsmodels, scikit-learn), Excel, Tableau Public, Google Colab
 
