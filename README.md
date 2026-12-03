@@ -1,12 +1,12 @@
 # Why COVID Increased Airbnb Hosts in Manchester, but Not Bookings
 
-An analysis of 6,575 live Airbnb listings in Greater Manchester. I looked at how the host market changed after COVID, and which trust signals that hosts control are linked to higher occupancy.
+New Airbnb hosts in Greater Manchester grew sharply after COVID, but they fill fewer nights. I cleaned 6,575 live listings, used multiple linear regression to find out why, then k-means clustering to find the host groups worth targeting. **Key finding:** being responsive (accepting requests and replying quickly) matters far more than having a profile photo.
 
-**Interactive dashboard (Tableau Public):** [View the dashboard](PASTE_YOUR_TABLEAU_VIZ_LINK_HERE)
+**Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/soheil.esteki7110/viz/WhyCOVIDIncreasedAirbnbHostsinManchesterbutNotBookings/Dashboard4)
 
-![Dashboard preview](images/dashboard.png)
+[![Dashboard preview](images/dashboard.png)](https://public.tableau.com/app/profile/soheil.esteki7110/viz/WhyCOVIDIncreasedAirbnbHostsinManchesterbutNotBookings/Dashboard4)
 
-**Tools:** Tableau Public, Python (pandas, statsmodels), Excel, Google Colab
+**Tools:** Python (pandas, statsmodels, scikit-learn), Excel, Tableau Public, Google Colab
 
 ---
 
@@ -18,7 +18,7 @@ I focused on things a host can control, such as replying quickly or verifying th
 
 ## Key findings
 
-1. **More new hosts, fewer bookings each.** Hosts who joined after COVID make up a much larger group than those who joined before it (about 54% more), but their listings have occupancy about 6.5 percentage points lower.
+1. **More new hosts, fewer bookings each.** Among hosts still listed in 2025, 41% more joined in 2022 to 2024 than in 2017 to 2019. Listings from post-COVID hosts have occupancy about 6.5 percentage points lower than listings from hosts who joined in 2015 to 2019.
 2. **Being responsive matters most.** Holding price, room type, borough and host size equal:
    - Accepting 90%+ of booking requests: **+9.8 points** occupancy
    - Replying to 90%+ of messages: **+6.3 points**
@@ -81,6 +81,6 @@ Put `Edited_listings.xlsx` in the same folder as the notebook, or change the fil
 
 ## About me
 
-I'm Soheil Esteki, a data analyst based in the UK. [LinkedIn](PASTE_YOUR_LINKEDIN_LINK_HERE) · [Tableau Public](https://public.tableau.com/app/profile/soheil.esteki7110)
+I'm Soheil Esteki, a data analyst based in the UK. [LinkedIn](https://www.linkedin.com/in/soheil-esteki-b670901a4/) · [Tableau Public](https://public.tableau.com/app/profile/soheil.esteki7110)
 
 Data credit: [Inside Airbnb](https://insideairbnb.com/)
