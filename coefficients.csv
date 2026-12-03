@@ -1,0 +1,12 @@
+Factor,Group,Effect,Low,High,Clear effect
+Acceptance rate 90%+,Trust signal,9.81,8.15,11.47,Clear
+Response rate 90%+,Trust signal,6.28,4.27,8.29,Clear
+Replies within an hour,Trust signal,3.28,1.25,5.3,Clear
+Identity verified,Trust signal,3.37,1.01,5.74,Clear
+Wrote a host bio,Trust signal,2.09,0.28,3.9,Clear
+Profile photo,Trust signal,2.05,-0.25,4.36,Not clear
+Host has 2+ listings,Control,-6.84,-8.31,-5.37,Clear
+Price 10% higher,Control,-0.77,-0.91,-0.63,Clear
+Each extra year hosting,Control,0.81,0.55,1.08,Clear
+Each extra guest,Control,0.51,0.14,0.88,Clear
+Private room (vs whole home),Control,-7.37,-9.57,-5.17,Clear
